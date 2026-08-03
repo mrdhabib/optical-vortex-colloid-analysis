@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: >-
+  If this software or its experimental examples contribute to your work,
+  please cite this repository and the associated paper when available.
+type: software
+title: Optical vortex colloid analysis
+authors:
+  - family-names: Moradi
+    given-names: Habib
+    affiliation: Dullens Lab, Radboud University
+repository-code: https://github.com/mrdhabib/optical-vortex-colloid-analysis
+license: Apache-2.0
+date-released: 2026-08-03

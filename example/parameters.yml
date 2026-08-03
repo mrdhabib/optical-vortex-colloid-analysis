@@ -1,0 +1,30 @@
+# Example parameters for the compact synthetic demonstration.
+# Confirm calibration independently before analysing experimental data.
+
+pixel_size_x_um: 0.277
+pixel_size_y_um: 0.277
+frame_rate_hz: 2.0
+particle_diameter_um: 2.84
+
+detection:
+  diameter_px: 11
+  separation_px: 9
+  minmass: 50
+  engine: python
+
+structure:
+  smoothing_shells: 0
+  include_central_particle_in_smoothing: true
+  boundary_margin_um: 5.0
+  display_angle_offset_deg: 0
+
+tracking:
+  search_range_px: 9
+  memory_frames: 3
+  minimum_track_length_frames: 5
+
+rotation:
+  initial_center_x_um: 25.0
+  initial_center_y_um: 25.0
+  radial_bin_width_um: 7.0
+  temporal_bin_frames: 5

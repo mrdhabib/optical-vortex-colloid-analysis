@@ -1,0 +1,47 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+._*
+
+# Generated example outputs (recreated by run_example.py)
+example/expected_output/*
+!example/expected_output/.gitkeep
+
+# Large regenerated paper-example tables (summary figures are kept)
+paper-examples/figure8_structure/expected_output/*_detections.parquet
+paper-examples/figure8_structure/expected_output/*_structure.parquet
+
+
+# Local Zenodo staging lives outside this repository; never commit TDMS.
+*.tdms
+*.tdms_index
+
+# Full dual-field Figure 8 sources (Zenodo / local holding only)
+paper-examples/figure8_structure/raw/_full_dual_fov_not_for_github/
+paper-examples/figure8_structure/raw/0000.tif
+paper-examples/figure8_structure/raw/0300.tif
+paper-examples/figure8_structure/raw/2500.tif
+paper-examples/figure8_structure/raw/7000.tif

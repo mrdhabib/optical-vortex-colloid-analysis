@@ -1,0 +1,51 @@
+shared:
+  optical_conditions:
+    vortex_number: 30
+    laser_power_mw: 46.5
+  acquisition:
+    frame_rate_hz: 2.0
+    analysis_start_frame: 200
+    analysis_end_frame: 1200
+  calibration:
+    pixel_size_um: 0.277
+  analysis:
+    minimum_track_observations: 50
+    radial_bin_width_um: 7.0
+    minimum_radial_bin_um: 0.0
+    maximum_radial_bin_um: 25.0
+    temporal_bin_frames: 50
+
+movies:
+  - panel: c
+    source_setting_z: 150
+    defocus_um: -114.549
+    display_defocus_um: -115
+    tracks_file: data/z150_tracks_analysis_ready.parquet
+    rotation_center_um: [70.93781693771136, 77.3299375231601]
+  - panel: d
+    source_setting_z: 180
+    defocus_um: -77.566
+    display_defocus_um: -78
+    tracks_file: data/z180_tracks_analysis_ready.parquet
+    rotation_center_um: [72.1542679104148, 74.22641454711145]
+  - panel: e
+    source_setting_z: 250
+    defocus_um: -42.172
+    display_defocus_um: -42
+    tracks_file: data/z250_tracks_analysis_ready.parquet
+    rotation_center_um: [71.19846909345951, 74.75939660510414]
+  - panel: f
+    source_setting_z: 290
+    defocus_um: -29.984
+    display_defocus_um: -30
+    tracks_file: data/z290_tracks_analysis_ready.parquet
+    rotation_center_um: [71.07363891601562, 73.14189910888672]
+    maximum_radial_bin_um: 7.0
+
+# The rotation centre is estimated by the same procedure for each movie, but
+# the fitted coordinates are dataset-specific because the illuminated region
+# can shift. Movies c-e use the shared radial selection (approximately
+# radius < 28 µm). Movie f uses bins 0 and 7 µm (approximately radius < 14 µm)
+# because its coherent rotating grain is smaller. For another experiment,
+# choose the largest complete radial bin that remains inside the coherently
+# rotating grain for the full analysis interval, before calculating velocity.

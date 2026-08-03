@@ -1,0 +1,5 @@
+file,sha256,rows,particles,first_frame,last_frame,minimum_observations,preparation_radius_um
+z150_tracks_analysis_ready.parquet,707002b8cc71924364cb3ee8b1c5ad87e520a9f668b6884960693687b285d399,672077,681,200,1200,50,42.0
+z180_tracks_analysis_ready.parquet,4ff0b064ded2fc5544f8ce6b459d8754d7c896c137ef5f7d184ef4495a29ed12,688084,695,200,1200,50,42.0
+z250_tracks_analysis_ready.parquet,8996cd9b59ae567fc09952e339adaa7e00ef96fa60e75eb18b8d51de38b6ebc9,627238,627,200,1200,50,42.0
+z290_tracks_analysis_ready.parquet,7adeaf232102b540b3b0bdf9cc38a9d4c2e60c9339d20cc3d4c94d593faf6eb2,630981,680,200,1200,50,42.0

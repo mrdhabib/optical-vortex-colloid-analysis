@@ -1,0 +1,35 @@
+# Figure 8 structural-analysis parameters.
+# The distributed images are the right camera field identified in the final
+# manuscript panels. The display crop only controls figure framing; analysis
+# uses the complete 661 x 714 px field.
+
+pixel_size_x_um: 0.277
+pixel_size_y_um: 0.277
+particle_diameter_um: 2.84
+
+frames:
+  - {file: raw/time_000min_right_field.tif, label: "0 min", source_index: 0, time_min: 0}
+  - {file: raw/time_005min_right_field.tif, label: "5 min", source_index: 300, time_min: 5}
+  - {file: raw/time_042min_right_field.tif, label: "42 min", source_index: 2500, time_min: 42}
+  - {file: raw/time_117min_right_field.tif, label: "117 min", source_index: 7000, time_min: 117}
+
+provenance_file: raw/data_provenance.csv
+
+detection:
+  diameter_px: 7
+  separation_px: 7
+  minmass: 220
+  engine: python
+
+structure:
+  smoothing_shells: 2
+  include_central_in_psi6_smoothing: false
+  include_central_in_area_fraction_smoothing: true
+  boundary_margin_um: 9.0
+  display_angle_offset_deg: 30.0
+
+plot:
+  # Coordinates are local to the distributed right-field images.
+  display_crop_px: {x_min: 40, x_max: 579, y_min: 109, y_max: 605}
+  local_area_fraction_range: [0.4, 0.8]
+  orientation_range_deg: [0.0, 60.0]

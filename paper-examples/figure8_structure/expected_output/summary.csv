@@ -1,0 +1,5 @@
+file,time_min,n_particles,median_psi6_magnitude_smoothed,median_local_area_fraction_smoothed
+raw/time_000min_right_field.tif,0,2174,0.11779823850865324,0.3975507954883999
+raw/time_005min_right_field.tif,5,2204,0.14154761374921176,0.3917036102426188
+raw/time_042min_right_field.tif,42,2260,0.1796543280739112,0.39083250131151703
+raw/time_117min_right_field.tif,117,2467,0.19865602451961903,0.40956992199569525
